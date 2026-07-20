@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import './App.css'
 
 const WHATSAPP_URL = "https://wa.me/254740401110?text=Hi!%20I%27d%20like%20to%20order%20a%20Peking%20duck."
@@ -235,6 +236,7 @@ function App() {
         <RevealOnScroll><OrderSection /></RevealOnScroll>
       </main>
       <Footer />
+      <Analytics />
     </>
   )
 }
